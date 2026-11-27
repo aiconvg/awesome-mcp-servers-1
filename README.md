@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[free-api Media](https://github.com/aiconvg/free-api-mcp-server)** - Text-to-speech (multi-voice), speech-to-text and OCR in one MCP server; hosted remote at https://www.open-api.aiconvg.xin/mcp or run locally with `npx -y free-api-mcp-server`; free guest tier, no API key required to start.
 
 ## Clients
 
